@@ -20,7 +20,7 @@ The Integrated Economic Alliance (IEA) started as a trade bloc between Virelia a
 - Chernarus (Founding)
 - Nyrland (Founding)
 
-## CSP
+## Calvane Security Protocol (CSP)
 
 ### Members
 

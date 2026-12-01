@@ -8,7 +8,7 @@ While decolonized without spilling of blood, the islands situation in the world 
 
 ## Information
 
-Primary Language: Atlian  
+Primary Language: Greek  
 Adjectival: Altian  
 
 ## Military Equipment

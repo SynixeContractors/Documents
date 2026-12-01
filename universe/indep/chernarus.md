@@ -22,4 +22,4 @@ Platform: 5.45 (AK-74)
 
 ### Nyrland
 
-Historical allies, founding members of Mutual Security Agreement
+Historical allies, founding members of the Mutual Security Alliance (MSA)

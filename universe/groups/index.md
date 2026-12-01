@@ -1,6 +1,17 @@
 # Groups
 
-- [Ikwan-As-Sayf](universe/groups/IkwanAsSayf.md)
+- [Disenfranchised Young Men](universe/groups/disenfranchisedyoungmen.md)
+- [Freedom Independence Army](universe/groups/fia.md)
+- [Groupe Valmont](universe/groups/groupevalmont.md)
+- [Ikhwan as-Sayf](universe/groups/IkwanAsSayf.md)
+- [ION Services](universe/groups/ion.md)
+- [Looters](universe/groups/looters.md)
+- [Luban Liberation Front](universe/groups/lubafront.md)
+- [Private Security](universe/groups/privatesecurity.md)
 - [Sons of the Coming Dawn](universe/groups/SonsOfTheComingDawn.md)
 - [Swift Response Battalions](universe/groups/SwiftResponseBattalion.md)
+- [Syndikat](universe/groups/syndikat.md)
 - [The Covenant](universe/groups/covenant.md)
+- [The Professionals](universe/groups/theprofessionals.md)
+- [Tura Insurgency](universe/opfor/argana.md?id=tura-insurgency)
+- [Yong Shì Mercenaries](universe/groups/yongshi.md)

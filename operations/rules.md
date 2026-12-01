@@ -39,7 +39,7 @@
 
 1. The pre-mission phase is from 60 minutes before the mission start time until the mission start time. The server will be available 60 minutes before the mission start time.
 
-2. You must be in TeamSpeak prior to loading into the mission. You may be connected to the lobby without TeamSpeak, but you must be in TeamSpeak before you load into your character.
+2. Your voice must be working before you load into your character. YARD carries voice in game, there is nothing else to join: check the YARD Voice page on the map shows you are connected, and run the microphone test (`Escape → Options → YARD Microphone Test`) if people can't hear you.
 
 3. You should have all your required gear and be ready to go at mission start time. It is recommended that you connect at least 15 minutes before the mission start time if you have gear changes to make, or 5 minutes before if you have have a good kit from the end of the previous mission.
 

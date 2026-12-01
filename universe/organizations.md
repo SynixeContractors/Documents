@@ -12,6 +12,24 @@ The Integrated Economic Alliance (IEA) started as a trade bloc between Virelia a
 - Karskoya
 - Courdane
 
+## Mutual Security Alliance (MSA)
+
+### Members
+
+- Breznia (Founding)
+- Chernarus (Founding)
+- Nyrland (Founding)
+
+## CSP
+
+### Members
+
+- Asarta
+- Blackmire
+- Dal Riada
+- M'Bakora
+- Tiyen
+
 ## United Nations
 
 Similar to the real-world United Nations, the UN is an international organization, with essentially every recognized nation on Earth as a member. It serves as a forum for diplomacy, conflict resolution, and international cooperation on issues such as human rights, environmental protection, and global security.

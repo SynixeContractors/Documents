@@ -24,6 +24,7 @@ The Integrated Economic Alliance (IEA) started as a trade bloc between Virelia a
 
 ### Members
 
+- Calvane
 - Asarta
 - Blackmire
 - Dal Riada

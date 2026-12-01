@@ -33,7 +33,7 @@
 ## Marksman
 
 1. [Marksman](certs/marksman/marksman.md)
-<!-- 2. [Sharpshooter](certs/makrsman/sharpshooter.md) -->
+<!-- 2. [Sharpshooter](certs/marksman/sharpshooter.md) -->
 2. Sharpshooter
 <!-- 3. [Sniper & Spotter](certs/marksman/sniper.md) -->
 

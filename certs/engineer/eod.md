@@ -76,7 +76,7 @@ Some mines cannot be activated by a person, and must be activated by a vehicle. 
 
 Explosive disposal is the preferred method of mine disposal. It is the safest method for the operator and has the least risk of injury. The operator should use the least amount of explosive to destroy the mine. The charges can be placed a few meters away while still being effective in most cases. If multiple mines are present, they should be destroyed in a single charge whenever possible.
 
-Follow the steps in [Explosives Handling](specialists/engineer/explosives.md) for the proper use of explosives.
+Follow the steps in [Explosives Handling](certs/engineer/explosives.md) for the proper use of explosives.
 
 After the explosive has been detonated, the operator should recheck the area under the presumption that the mine was not destroyed.
 
